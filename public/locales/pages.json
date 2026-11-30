@@ -1,0 +1,39 @@
+{
+  "pages": {
+    "en": {
+      "Abreise": "Departure",
+      "Alle Porträts sind fertig und gesendet.": "All portraits are ready and sent.",
+      "Anfrage bearbeiten": "Edit request",
+      "Anreise": "Arrival",
+      "Anreise & Abreise — nächste 7 Tage": "Arrivals & Departures — Next 7 Days",
+      "Aufenthalt": "Stay",
+      "Aufenthalt planen": "Plan stay",
+      "Bearbeiten": "Edit",
+      "Erstellen": "Create",
+      "Gerade ist es ruhig im Haus.": "It's quiet in the house right now.",
+      "Gerade zu Gast": "Currently Staying",
+      "Heute": "Today",
+      "Heute gehen {0} wieder heim.": "{0} going home today.",
+      "Heute reisen {0} an — {1} gehen heim.": "{0} arriving today — {1} going home.",
+      "Heute reisen {0} an.": "{0} arriving today.",
+      "Keine Anreisen oder Abreisen in den nächsten 7 Tagen.": "No arrivals or departures in the next 7 days.",
+      "Keine offenen Anfragen — alles beantwortet.": "No open requests — all answered.",
+      "Neu": "New",
+      "Neue Anfrage von {0} wartet auf dich.": "New request from {0} is waiting for you.",
+      "Neue Reservierungsanfragen": "New Booking Requests",
+      "Neuer Hund": "New Dog",
+      "Noch nicht gesendet": "Not sent yet",
+      "Offene Anfragen": "Open Requests",
+      "Ohne Hund": "Without dog",
+      "Porträt als gesendet markieren": "Mark portrait as sent",
+      "Porträt erstellen": "Create portrait",
+      "Porträt fehlt": "Portrait missing",
+      "Porträt fehlt oder nicht gesendet": "Portrait missing or not sent",
+      "Porträt offen": "Profile Open",
+      "Senden": "Send",
+      "Zu Gast sind gerade {0}.": "Currently hosting {0}.",
+      "{0} verschoben": "{0} postponed"
+    }
+  },
+  "v": 1
+}
