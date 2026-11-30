@@ -1,0 +1,43 @@
+{
+  "version": 1,
+  "pages": [
+    {
+      "slug": "reservierungsanfrage",
+      "component": "Reservierungsanfrage",
+      "title": "Reservierungsanfrage",
+      "endpoints": [
+        {
+          "entity": "aufenthalte",
+          "op": "list",
+          "fields": [
+            "anreise",
+            "abreise",
+            "hund",
+            "status"
+          ],
+          "scope": "r.v_status != 'storniert' and r.v_abreise >= today()",
+          "scope_description": "zeigt nur nicht stornierte Aufenthalte, die noch nicht beendet sind (nur Anreise und Abreise)",
+          "max_records": 500
+        },
+        {
+          "entity": "reservierungsanfragen",
+          "op": "create",
+          "fields": [
+            "anfrage_vorname",
+            "anfrage_nachname",
+            "anfrage_email",
+            "anfrage_telefon",
+            "anfrage_hund_name",
+            "anfrage_hund_rasse",
+            "wunsch_von",
+            "wunsch_bis",
+            "nachricht"
+          ],
+          "preset_fields": {
+            "bearbeitungsstatus": "neu"
+          }
+        }
+      ]
+    }
+  ]
+}

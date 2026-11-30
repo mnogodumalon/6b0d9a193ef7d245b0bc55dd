@@ -19,6 +19,11 @@ const IntentFields = lazy(() => import('@/pages/IntentFields'));
 const IntentsAdmin = lazy(() => import('@/pages/IntentsAdmin'));
 const AppMap = lazy(() => import('@/pages/AppMap'));
 // <custom:imports>
+const IntentAufenthaltPlanenPage = lazy(() => import('@/pages/intents/AufenthaltPlanenPage'));
+import { DashboardSkeleton } from '@/components/DashboardStates';
+const IntentAnfrageBearbeitenPage = lazy(() => import('@/pages/intents/AnfrageBearbeitenPage'));
+const IntentPortraetErstellenPage = lazy(() => import('@/pages/intents/PortraetErstellenPage'));
+const IntentPortraetSendenPage = lazy(() => import('@/pages/intents/PortraetSendenPage'));
 // </custom:imports>
 
 // Lazy: public pages live outside <Layout> and only load on /#/public/:slug —
@@ -108,6 +113,10 @@ export default function App() {
                 <Route path="verwaltung/oeffentliche-seiten" element={<PublicPagesAdmin />} />
                 <Route path="verwaltung/oeffentliche-seiten/:slug/felder" element={<PublicPageFields />} />
                 {/* <custom:routes> */}
+                <Route path="intents/aufenthalt-planen" element={<Suspense fallback={<DashboardSkeleton />}><IntentAufenthaltPlanenPage /></Suspense>} />
+                <Route path="intents/anfrage-bearbeiten" element={<Suspense fallback={<DashboardSkeleton />}><IntentAnfrageBearbeitenPage /></Suspense>} />
+                <Route path="intents/portraet-erstellen" element={<Suspense fallback={<DashboardSkeleton />}><IntentPortraetErstellenPage /></Suspense>} />
+                <Route path="intents/portraet-senden" element={<Suspense fallback={<DashboardSkeleton />}><IntentPortraetSendenPage /></Suspense>} />
                 {/* </custom:routes> */}
                 {/* An unknown hash (a bookmark from before a rebuild renamed the
                     flows, a mistyped link) must not be a blank page. */}
